@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>**Amman's Quiet Revolution: A Month of Arabic Novels Sparks a New Voice**</p>
+            <br>
+            <p>In the heart of Amman, a modest book club gathered for a single month, devouring Arabic novels and testing the limits of their literary appetite. The final meeting turned the usual discussion into a lively debate over favorite characters, and, unexpectedly, gave a shy participant the courage to read her own short story aloud for the first time. What began as a quiet reading circle ended in a collective affirmation of unheard voices.</p>
+            <br>
+            <p>For four weeks the members met regularly, each session a concise exchange of impressions, themes, and the subtle nuances that only native Arabic prose can reveal. The club’s modest size allowed every opinion to surface, turning the act of reading into a shared exploration of identity, history, and imagination.</p>
+            <br>
+            <p>When the month concluded, the conversation shifted from plot to character. Members argued passionately, defending the moral complexity of one protagonist while championing the resilience of another. The debate illuminated how personal experience colors literary preference, and how a single novel can ignite a chorus of divergent yet equally valid viewpoints.</p>
+            <br>
+            <p>Amid the animated discourse, a shy member stepped forward and read her own short story—a piece she had never shared before. The room fell into attentive silence, then into an appreciative ripple of nods. Her voice, tentative at first, grew steadier as she realized the audience was not merely listening but valuing each word.</p>
+            <br>
+            <p>The experience left an indelible mark on the group, reinforcing the club’s purpose: to nurture not only the love of reading but also the confidence to create. As the member who read her story later reflected, “I almost stayed silent, but this group made me feel my words were worth hearing.”</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>**Amman’s One‑Month Arabic Novel Marathon Ends with a Character‑Ranking Summit and a First‑Time Self‑Publication Reading**</p>
+            <br>
+            <p>A modest book club convened in Amman for an intensive thirty‑day immersion in contemporary Arabic prose. The final session, billed as a “critical appraisal of favorite characters,” proceeded with the gravitas usually reserved for parliamentary hearings. Amid the scholarly posturing, a previously reticent participant elected to present an original short story to the assembly for the inaugural time.</p>
+            <br>
+            <p>The agenda, meticulously drafted on a single sheet of lined paper, allocated precisely fifteen minutes for each member to articulate the merits of their chosen protagonist. Arguments were delivered in a measured cadence, citations of narrative technique were offered with the decorum of academic footnotes, and occasional interjections were recorded in the official minutes as “aside.” The atmosphere was deliberately cultivated to mirror a symposium rather than a casual gathering of readers.</p>
+            <br>
+            <p>When the floor turned to the shy member, the club’s clerk supplied a ceremonial lectern and a freshly inked copy of the manuscript. The reading was executed without applause, without interruption, and without the customary post‑reading critique that typically follows such performances. The narrative, a compact exploration of urban alienation, was delivered in a voice that balanced earnestness with the restraint demanded by the setting.</p>
+            <br>
+            <p>The session concluded with a unanimous motion to archive the discussion notes and to schedule the next literary undertaking, which, according to the club’s charter, will involve a comparative study of post‑colonial themes across three regional dialects. The record will note that the shy member’s contribution, while singular in form, was accorded the same procedural respect as the character analyses that preceded it.</p>
+            <br>
+            <p>As the shy member later reflected, “I almost stayed silent, but this group made me feel my words were worth hearing.”</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>

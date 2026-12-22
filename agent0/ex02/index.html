@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="article-card">
+
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date"></span>
+            </div>
+
+            <div class="article-body">
+                        <p>**Title:** Amman’s Intimate Page‑Turners: A Month‑Long Dive into Arabic Fiction Ignites Debate and a First‑Time Storytelling Debut</p>
+        <br>
+        <p>**Introduction:**</p>
+        <p>For four weeks the modest living‑room of a downtown Amman café transformed into a crucible of contemporary Arabic narrative, as a tight‑knit book club devoured a curated selection of modern novels. At the final gathering, voices rose in a spirited clash over beloved protagonists—each argument punctuated by the rhythmic thrum of a city that lives through its stories. In a moment that stole the room’s breath, the group’s shyest member stepped forward, reading her own short story aloud for the very first time, turning the night from critique to creation.</p>
+            </div>
+
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const dateEl = document.getElementById("article-date");
+        if (dateEl) {
+            const now = new Date();
+            dateEl.textContent = now.toLocaleDateString("en-GB", {
+                weekday: "long",
+                year: "numeric",
+                month: "long",
+                day: "numeric"
+            });
+        }
+    </script>
+
+</body>
+</html>
